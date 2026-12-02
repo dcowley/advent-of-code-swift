@@ -10,3 +10,5 @@ lcov.info
 Package.resolved
 
 Day*.txt
+.secrets
+.cache/
